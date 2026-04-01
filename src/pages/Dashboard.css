@@ -1,0 +1,166 @@
+.dashboard-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.dashboard-header h2 {
+  font-size: 2rem;
+  color: #fff;
+  margin-bottom: 0.25rem;
+}
+
+.dashboard-header p {
+  color: var(--text-muted);
+}
+
+.flex-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: auto;
+  margin: 0;
+  padding: 0.8rem 1.5rem;
+}
+
+.balances-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.balance-card {
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--card-border);
+  border-radius: 16px;
+  padding: 1.5rem;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.balance-card:hover {
+  transform: translateY(-4px);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.balance-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: var(--card-color, var(--accent-base));
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.card-lbl {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.wallet-icon {
+  color: var(--card-color, var(--accent-base));
+}
+
+.main-balance {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #fff;
+  font-family: 'General Sans', sans-serif;
+  letter-spacing: -0.02em;
+  margin-bottom: 1.5rem;
+}
+
+.card-bottom {
+  display: flex;
+  gap: 1.5rem;
+  border-top: 1px solid var(--card-border);
+  padding-top: 1rem;
+}
+
+.stat {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.stat.in {
+  color: #10b981;
+}
+
+.stat.out {
+  color: #ef4444;
+}
+
+.c-tithe { --card-color: var(--color-tithe); }
+.c-bills { --card-color: var(--color-bills); }
+.c-churchFunds { --card-color: var(--color-church); }
+.c-workers { --card-color: var(--color-workers); }
+.c-expenses { --card-color: var(--color-expenses); }
+
+@media (max-width: 768px) {
+  .dashboard-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .dashboard-header h2 {
+    font-size: 1.5rem;
+  }
+  
+  .main-balance {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  .flex-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .balances-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+  }
+
+  .balance-card {
+    padding: 1rem;
+  }
+
+  .card-lbl {
+    font-size: 0.75rem;
+  }
+
+  .card-bottom {
+    gap: 0.75rem;
+    flex-wrap: wrap;
+  }
+
+  .stat {
+    font-size: 0.75rem;
+  }
+}

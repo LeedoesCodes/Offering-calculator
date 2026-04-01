@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=General+Sans:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --bg-base: #0a0a0b;
+  --bg-surface: #141416;
+  --bg-surface-elevated: #1e1e21;
+  --primary-glow: rgba(99, 102, 241, 0.15);
+  
+  --text-main: #fcfcfd;
+  --text-muted: #a1a1aa;
+  
+  --accent-base: #6366f1;
+  --accent-hover: #4f46e5;
+  --accent-light: #818cf8;
+
+  --card-border: rgba(255, 255, 255, 0.08);
+  --glass-bg: rgba(20, 20, 22, 0.6);
+
+  /* Specific Allocation Colors */
+  --color-tithe: #f59e0b;
+  --color-bills: #ec4899;
+  --color-church: #8b5cf6;
+  --color-pastor: #3b82f6;
+  --color-workers: #10b981;
+  --color-expenses: #06b6d4;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--bg-base);
+  color: var(--text-main);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'General Sans', sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+input, button {
+  font-family: inherit;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-base);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--bg-surface-elevated);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
